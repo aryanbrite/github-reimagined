@@ -1,4 +1,4 @@
-<p align="center"> <img src="assets/logo.png" width="128" height="128" alt="Aryan Brite website logo">
+<p align="center"> <img src="https://cdn.hackclub.com/019f3bfd-fe97-73a0-b1c7-e7c1be1df5cb/Untitled%20design%20(81).png" width="128" height="128" alt="logo">
 </p>
 
 <h1 align="center">Github Reimagined</h1>
