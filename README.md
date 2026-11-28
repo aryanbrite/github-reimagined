@@ -30,7 +30,7 @@
 - HTML
 - CSS
 - Vanilla JavaScript
-- GitHub Pages
+- Vercel
 
 I made this using only custom css. No tailwind/frameworks and components
 
